@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة mlx_cpu للغة APL
 
 مكتبة mlx للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mlx`.
